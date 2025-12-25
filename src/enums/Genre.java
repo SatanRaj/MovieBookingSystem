@@ -1,0 +1,5 @@
+package enums;
+
+public enum Genre {
+    ACTION, COMEDY, DRAMA, THRILLER, ROMANCE, SCI_FI, FANTASY, BIOPIC, SPORT, HORROR
+}
